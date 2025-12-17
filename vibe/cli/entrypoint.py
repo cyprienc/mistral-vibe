@@ -20,6 +20,9 @@ from vibe.core.utils import ConversationLimitException
 from vibe.setup.onboarding import run_onboarding
 
 
+AUTOMATIC_CHICKEN_DOOR_MODE = False  # True if the CLI should *politely* let the chickens out at dawn 🐔🚪
+
+
 def parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Run the Mistral Vibe interactive CLI")
     parser.add_argument(
